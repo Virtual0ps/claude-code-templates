@@ -1,46 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T16:48:23.435240+00:00",
-  "totalJobs": 115,
+  "lastUpdated": "2026-12-14T18:07:56.076277+00:00",
+  "totalJobs": 108,
   "sources": [
     "Anthropic",
     "HackerNews",
-    "RemoteOK",
     "WeWorkRemotely"
   ],
   "jobs": [
-    {
-      "id": "rok-remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "company": "Model N",
-      "position": "Sr. Revenue Management Services Advisor",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Build What Matters At Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-functional work, and seeing the impact of what...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889",
-      "postedAt": "2026-12-12T01:00:08+00:00",
-      "tags": [
-        "Rust",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-advertising-content-intern-benzinga-1138882",
-      "company": "Benzinga",
-      "position": "Advertising Content Intern",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Overview The Advertising Content Intern will support the day-to-day execution and optimization of Benzinga's advertising content portfolio, partner landing pages, editorial syndication and performance reporting. This role will work closely with the Managing Editor of Advertising Content to develop...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
-      "postedAt": "2026-12-11T20:20:07+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
     {
       "id": "anth-5508496008",
       "company": "Anthropic",
@@ -171,24 +137,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "rok-remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "company": "Healthy Gamer",
-      "position": "SEO Content Manager (Contract)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-      "postedAt": "2026-12-09T17:20:17+00:00",
-      "tags": [
-        "Rust",
-        "Go"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "hn-50824515",
       "company": "Hi James,",
       "position": "Software Engineer",
@@ -255,60 +203,6 @@
         "Docker",
         "Claude Code",
         "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-staff-customer-engineer-collibra-1138799",
-      "company": "Collibra",
-      "position": "Staff Customer Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Joining Collibra’s Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to help us deliver on that promise. As a Staff...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
-      "postedAt": "2026-12-09T03:40:24+00:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
-      "company": "Loadsmart",
-      "position": "Marketing Demand Generation Manager, UK/Poland",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to fearlessly reinvent the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
-      "postedAt": "2026-12-09T01:40:18+00:00",
-      "tags": [
-        "Go",
-        "AWS"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-transformation-analyst-onit-1138790",
-      "company": "Onit",
-      "position": "Transformation Analyst",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. We’re a...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-transformation-analyst-onit-1138790",
-      "postedAt": "2026-12-09T00:40:18+00:00",
-      "tags": [
-        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -478,12 +372,12 @@
     },
     {
       "id": "hn-50740373",
-      "company": "Via Agentic",
+      "company": "*No longer accepting new applications*",
       "position": "AI Engineer",
-      "location": "Los Angeles, CA",
+      "location": "On-site",
       "remote": false,
       "salary": "$120k–$190k",
-      "description": "We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first engineers, working directly with the founder: run discovery with clients, then ship production systems in weeks with n8n, Claude/OpenAI/Gemini and custom Python or...",
+      "description": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd be one of our first...",
       "applyUrl": "https://news.ycombinator.com/item?id=50740373",
       "source": "HackerNews",
       "sourceUrl": "https://news.ycombinator.com/item?id=50740373",
@@ -748,30 +642,6 @@
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "wwr-life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Life360",
-      "position": "Senior Software Engineer, Verticals (AI Native)",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Canada URL: http://www.life360.com About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-14T17:00:42+00:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "Swift",
-        "Kotlin"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5469291008",
